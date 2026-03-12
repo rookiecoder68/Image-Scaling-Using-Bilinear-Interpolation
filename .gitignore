@@ -1,0 +1,12 @@
+I-Chip'26-PS1.pdf
+Template_Design.txt
+
+# Generated artifacts
+mysim
+input.hex
+output.hex
+*.vcd
+
+# Python cache
+__pycache__/
+*.pyc
